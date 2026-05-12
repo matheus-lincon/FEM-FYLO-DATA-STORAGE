@@ -1,0 +1,48 @@
+/* TEXT COLORS */
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+/* BACKGROUNDS */
+.bg {
+  background-color: var(--bg);
+}
+
+.bg-container {
+  background-color: var(--bg-container);
+}
+
+.bg-gradient {
+  background: var(--gradient);
+}
+
+/* FONT FAMILY */
+.ff-primary {
+  font-family: var(--ff-primary);
+}
+
+/* FONT WEIGHT */
+.fw-r {
+  font-weight: var(--fw-r);
+}
+
+.fw-b {
+  font-weight: var(--fw-b);
+}
+
+/* FONT SIZE */
+.fs-xl {
+  font-size: var(--fs-xl);
+}
+
+.fs-sm {
+  font-size: var(--fs-sm);
+}
+
+.fs-xs {
+  font-size: var(--fs-xs);
+}
