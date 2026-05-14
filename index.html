@@ -11,13 +11,55 @@
   <link rel="stylesheet" href="./src/styles/utils.css">
 </head>
 
-<body>
-  You’ve used 815 GB of your storage
+<body class="bg">
+  <main class="fylo">
+    <div class="fylo__container">
+      <div class="main__wrapper bg-container">
+        <div class="fylo__logo">
+          <a href="/">
+            <img src="./src/images/logo.svg" alt="Go to Fylo's home page">
+          </a>
+        </div>
 
-  185 GB Left
-
-  0 GB
-  1000 GB
+        <ul class="fylo__options">
+          <li class="fylo__option">
+            <button class="button bg" type="button" aria-label="Create document">
+              <img src="./src/images/icon-document.svg" alt="">
+            </button>
+          </li>
+          <li class="fylo__option">
+            <button class="button bg" type="button" aria-label="Create folder">
+              <img src="./src/images/icon-folder.svg" alt="">
+            </button>
+          </li>
+          <li class="fylo__option">
+            <button class="button bg" type="button" aria-label="Upload from this device">
+              <img src="./src/images/icon-upload.svg" alt="">
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="secondary__wrapper bg-container">
+        <p class="fylo__text ff-primary fw-r fs-sm text-primary">
+          You’ve used <strong class="text-secondary">815 GB</strong> of your storage
+        </p>
+        <div class="fylo__storage">
+          <div class="fylo__storage-left">
+            <p class="storage__left-amount ff-primary fw-b text-secondary fs-xl">
+              185 <span class="fs-sm text-primary">GB Left</span>
+            </p>
+          </div>
+          <div class="fylo__storage-container">
+            <div class="storage-bar"></div>
+            <div class="fylo__storage-amount">
+              <p class="storage__min-amount ff-primary fw-b text-secondary fs-xs">0 GB</p>
+              <p class="storage__max-amount ff-primary fw-b text-secondary fs-xs">1000 GB</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 </body>
 
 </html>
