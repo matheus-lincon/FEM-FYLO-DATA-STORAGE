@@ -72,4 +72,17 @@ body {
   display: grid;
   align-items: center;
   min-height: 100dvh;
+
+  background-image: url("../images/bg-mobile.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+}
+
+@media screen and (min-width: 48rem) {
+  body {
+    background-image: url("../images/bg-desktop.png");
+    background-size: 100% 50vh;
+    background-position: bottom;
+  }
 }
