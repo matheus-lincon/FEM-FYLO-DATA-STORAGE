@@ -36,7 +36,8 @@
   padding-block-start: var(--space-2xl);
   padding-block-end: var(--space-4xl);
 
-  display: grid;
+  display: flex;
+  flex-direction: column-reverse;
   border-radius: 0.5rem;
 }
 
@@ -46,7 +47,7 @@
 
 .fylo__storage {
   display: flex;
-  flex-direction: column-reverse;
+  flex-direction: column;
 }
 
 .fylo__storage-container {
@@ -129,8 +130,31 @@
   }
 
   .secondary__wrapper {
+    flex-direction: column;
     width: 100%;
     max-width: 540px;
+
+    padding: var(--space-3xl);
+  }
+
+  .storage__left-amount {
+    position: relative;
+    margin-block-start: -6rem;
+    justify-self: end;
+  }
+
+  .storage__left-amount::after {
+    position: absolute;
+    content: "";
+    display: block;
+
+    width: 0;
+    height: 0;
+    border-left: 40px solid transparent;
+    border-top: 40px solid white;
+
+    bottom: -25px;
+    right: 0;
   }
 
   .fylo__text {
