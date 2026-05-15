@@ -1,0 +1,135 @@
+.fylo__container {
+  margin-inline: var(--space-lg);
+  display: grid;
+  gap: var(--fluid-sm-xl);
+}
+
+.main__wrapper {
+  padding: var(--space-4xl);
+  display: grid;
+  gap: var(--space-3xl);
+
+  border-radius: 0.5rem;
+  border-top-right-radius: 6rem;
+}
+
+.fylo__options {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.fylo__option .button {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 0.5rem;
+
+  border: none;
+  cursor: pointer;
+}
+
+.secondary__wrapper {
+  padding-inline: var(--space-2xl);
+  padding-block-start: var(--space-2xl);
+  padding-block-end: var(--space-4xl);
+
+  display: grid;
+  border-radius: 0.5rem;
+}
+
+.fylo__text {
+  text-align: center;
+}
+
+.fylo__storage {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.fylo__storage-container {
+  margin-block-start: var(--space-md);
+  margin-block-end: var(--space-sm);
+
+}
+
+.storage__left-amount {
+  background-color: #fff;
+  color: #000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  gap: var(--space-xs);
+  padding-inline: var(--space-lg);
+  padding-block: var(--space-md);
+  border-radius: 1rem;
+
+  margin-block-end: -6rem;
+  max-width: 11.125rem;
+}
+
+.storage__left-amount span {
+  padding-block-start: 0.5rem;
+}
+
+.storage-bar {
+  height: 20px;
+  width: 100%;
+  background-color: red;
+  background-color: var(--bg);
+  border-radius: 1rem;
+  margin-block-end: var(--space-xs);
+  padding: 2px;
+
+  display: flex;
+  align-items: center;
+}
+
+.storage-bar__progress {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  border-radius: 1rem;
+  width: 81.5%;
+  height: 100%;
+  padding: 2px;
+  background: var(--gradient);
+}
+
+.storage-bar__progress::after {
+  content: "";
+  display: block;
+  width: 12px;
+  height: 12px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+.fylo__storage-amount {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media screen and (min-width: 48rem) {
+
+  .fylo__container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+  }
+
+  .main__wrapper {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .secondary__wrapper {
+    width: 100%;
+    max-width: 540px;
+  }
+}
